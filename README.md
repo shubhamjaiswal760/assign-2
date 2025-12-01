@@ -22,8 +22,6 @@ Server runs on `http://localhost:5000`
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/mern-auth
 JWT_SECRET=your_jwt_secret_key
-JWT_EXPIRE=7d
-NODE_ENV=development
 CORS_ORIGIN=http://localhost:3000
 ```
 
